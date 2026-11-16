@@ -20,6 +20,3 @@ env/
 
 # Runtime artifacts
 *.log
-
-# Downloaded model binaries
-models/*.task
