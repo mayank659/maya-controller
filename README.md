@@ -47,7 +47,7 @@ to track your index fingertip and use hand poses for mouse movement, clicks, and
 
 # 📦 Installation
 
-## Step 0 - Ensure Python is installed
+## Step 1 - Ensure Python is installed
 
 For Linux and Mac system, please use `python3` instead of `python` in the commands below </br>
 
@@ -57,7 +57,7 @@ python -V
 ```
 
 ---
-## Step 1 — Download the code
+## Step 2 — Download the code
 
 ```bash
 https://github.com/mayank659/maya-controller/
@@ -65,13 +65,13 @@ https://github.com/mayank659/maya-controller/
 
 ---
 
-## Step 2 — Install Dependencies
+## Step 3 — Install Dependencies
 
 ```bash
 python -m pip install --break-system-packages -r requirements.txt
 ```
 
-## Step 3 — Download Hand Landmarker Model
+## Step 4 — Download Hand Landmarker Model
 
 ```bash
 python setup_models.py
